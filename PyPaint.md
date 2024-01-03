@@ -1,11 +1,11 @@
 Classes de l'application : 
-* DrawingApp
+* Brush
+    * PencilBrush
+    * SprayBrush
+    * EraserBrush
 * Canvas
-* BrushTool
-* LineTool
-* RectangleTool
-* CircleTool
-* Shape
-* ColorPicker
-* SizePicker
-* SaveDialog
+* DrawingApp
+* Buttons
+    * EraserButton
+    * SizeButton
+    * SprayButton
