@@ -9,6 +9,8 @@ La taille du trait ainsi que la couleur sont personnalisable et une fois fini, l
 ![image](https://github.com/MissonO/Dev-II-2023/assets/75579209/c69ced69-2daa-40b7-83e2-1b13cf9eb140)
 </details>
 
+[Lien de téléchargement de l'application](https://ephec-my.sharepoint.com/:u:/g/personal/he202016_students_ephec_be/ERDoT2QRxoVDsFSy9DbNbIUBdVnGXcTAd41vE5CF8J2pWQ?e=SMRM0B)
+
 # Application orienté objet
 
 L'application PyPaint est séparée en plusieurs classes ayant chacune une fonction bien précise et pour certaines des classes dérivées qui héritent des propriétés de la classe parent.
