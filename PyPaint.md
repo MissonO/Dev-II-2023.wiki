@@ -3,6 +3,12 @@
 Pypaint est une application de dessin sur canva blanc. Elle permet de dessiner ce que l'on souhaite avec sa souris en utilisant un pinceau ou bien un spray. Si une erreur est commise, l'utilisateur peut effacer son trait.
 La taille du trait ainsi que la couleur sont personnalisable et une fois fini, l'utilisateur peut enregistrer son dessin en format jpeg, png ou gif au nom choisit et dans le dossier souhaité.
 
+<details><summary>Exemple de dessin fait sur l'application</summary>
+<br>
+
+![image](https://github.com/MissonO/Dev-II-2023/assets/75579209/c69ced69-2daa-40b7-83e2-1b13cf9eb140)
+</details>
+
 # Application orienté objet
 
 L'application PyPaint est séparée en plusieurs classes ayant chacune une fonction bien précise et pour certaines des classes dérivées qui héritent des propriétés de la classe parent.
