@@ -14,4 +14,6 @@ Le fichier de l'application est sur la branche ligneDeCommande du repo : [Lien](
 
 ## Testing et linter
 
-Les différentes fonctions de l'application sont testées avec unittest de python : [Code](https://github.com/MissonO/Dev-II-2023/blob/ligneDeCommande/test_ligneDeCommande.py)
+Les différentes fonctions de l'application sont testées avec unittest de python et fluke8 comme linter.
+
+[Code](https://github.com/MissonO/Dev-II-2023/blob/ligneDeCommande/test_ligneDeCommande.py)
