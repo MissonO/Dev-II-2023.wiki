@@ -101,3 +101,35 @@ La classe PencilBrush(Brush) est utilisée pour le pinceau classique qui dessine
 La classe SprayBrush(Brush) est utilisée comme spray. A chaque appel de la fonction draw des points sont envoyés aléatoirement sur le canva dans la zone de taille choisie.
 
 La classe EraserBrush(Brush) est utilisée comme gomme. Elle dessine en blanc sur le canva.
+
+# Testing, linter et CI/CD
+ 
+### Testing
+L'application est testée avec des tests unitaires via pytest. Les différentes fonction sont testées avec un code coverage général de 83%.
+<details><summary>Code coverage/summary>
+<br>
+
+![image](https://github.com/MissonO/Dev-II-2023/assets/75579209/a84ca714-6be9-4d39-84a3-f9537faad881)
+
+</details>
+
+### Linter
+
+Fluke8 est utilisé afin de maintenir une cohésion et structure dans le code. En plus d'une vérification dans l'environnement de programmation (VSCode), une vérification est faite lorsque le code est envoyé sur Github.
+
+### CI/CD
+
+Un workflow Github est mis en place avec l'aide de Github actions et certaines modifications ma part pour vérifier du bon fonctionnement de l'application lorsque celle-ci est push sur Github.
+
+Le workflow se compose de : 
+
+* Set up jobs
+* Run actions/checkout@v3
+* Set up Python 3.10
+* Install dependencies
+    * Les dépendances sont centralisées dans un fichier nommé requirements.txt
+* Run flake8
+* Test with pytest
+* Post Set up Python 3.10
+* Post Run actions/checkout@v3
+* Complete job
