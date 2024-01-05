@@ -13,6 +13,7 @@ Blocus :
 
 * Application en ligne de commande
 * Application Orienté Objet
+* Démo de l'utilisation collective d'un repo Git
 * Tp7
 * Plan de travail individuel
 * Diagramme UML et d'architecture du projet
