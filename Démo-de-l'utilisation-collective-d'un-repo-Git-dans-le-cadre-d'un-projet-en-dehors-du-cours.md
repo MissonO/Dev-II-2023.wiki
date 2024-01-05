@@ -1,5 +1,7 @@
 # Smartshade
 
+[Vidéo de présentation](https://ephec-my.sharepoint.com/:v:/g/personal/he202016_students_ephec_be/EUz53cs43CRLuXd6UVhJAXcBuu4aU9fwrWE7Tw4JG-zQ7A?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=UgjlbM)
+
 ### Présentation du projet
 
 Dans le cadre du cours de projet d'intégration nous avons utilisé github afin de gérer notre code.
