@@ -10,6 +10,8 @@ L'utilisateur utilise les lignes de commande pour indiquer les différents param
 Ensuite le mot de passe générer est affiché et il est demandé à l'utilisateur s'il veut le sauvegarder dans un fichier texte nommée passwords.txt et l'associer à un nom d'utilisateur.
 Ensuite il peut afficher les mots de passe enregistrés dans ce fichier.
 
+Le fichier de l'application est sur la branche ligneDeCommande du repo : [Lien](https://github.com/MissonO/Dev-II-2023/blob/ligneDeCommande/ligneDeCommande.py)
+
 ## Testing et linter
 
-Les différentes fonctions de l'application sont testées avec unittest de python : 
+Les différentes fonctions de l'application sont testées avec unittest de python : [Code](https://github.com/MissonO/Dev-II-2023/blob/ligneDeCommande/test_ligneDeCommande.py)
