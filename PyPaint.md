@@ -106,7 +106,7 @@ La classe EraserBrush(Brush) est utilisée comme gomme. Elle dessine en blanc su
  
 ### Testing
 L'application est testée avec des tests unitaires via pytest. Les différentes fonction sont testées avec un code coverage général de 83%.
-<details><summary>Code coverage/summary>
+<details><summary>Code coverage</summary>
 <br>
 
 ![image](https://github.com/MissonO/Dev-II-2023/assets/75579209/a84ca714-6be9-4d39-84a3-f9537faad881)
