@@ -1,5 +1,15 @@
 # [Vidéo de présentation](https://ephec-my.sharepoint.com/:v:/g/personal/he202016_students_ephec_be/EV02tIkZ9sVEkKtS8iFQb0ABLvucilMr-AJ5gMX05qKmPg?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=9G88MN)
 
+# Vidéo de présentation d'août :
+<details><summary> Vidéo</summary>
+<br>
+
+Le titre "script en ligne de commande" n'est pas bon, il s'agit du nom de la réunion que j'ai utilisé pour mes enregistrements.
+
+https://github.com/user-attachments/assets/d7b766c1-ef37-4841-a973-31f93a1d747e
+
+</details>
+
 # PyPaint
 
 Pypaint est une application de dessin sur canva blanc. Elle permet de dessiner ce que l'on souhaite avec sa souris en utilisant un pinceau ou bien un spray. Si une erreur est commise, l'utilisateur peut effacer son trait.
@@ -38,10 +48,52 @@ Classes de l'application :
 
 </details>
 
-## Programmation par contrat : 
+## Août : Programmation par contrat : 
 
+Afin de répondre à la compétence ANALYSE3, j'ai intégré des PRE, POST et RAISE dans le code.
 
+Exemple pour draw : 
+```
+def draw(self, event):
+        """
+        Draw on the canvas
+        PRE: event is a tkinter event with x and y coordinates
+             self is an instance of Canvas with eraser_mode,
+             brush_size and current_brush
+        POST: the brush draws on the canvas on the selected x and y coordinates
+              self.current_brush is updated
+        RAISE: tk.messagebox.showerror if an error occurs
+        """
+        try:
 
+            # Récupère les coordonnées de la souris
+            x, y = event.x, event.y
+
+            # Si le mode gomme est activé, on utilise le pinceau gomme
+            if self.eraser_mode:
+                self.current_brush = EraserBrush(self, size=self.brush_size)
+            # Sinon, on utilise le crayon
+            elif isinstance(
+                self.current_brush,
+                PencilBrush
+            ) and not self.eraser_mode:
+                self.current_brush = PencilBrush(self, size=self.brush_size)
+            # Sinon, on utilise le  spray
+            elif isinstance(
+                self.current_brush,
+                SprayBrush
+            ) and not self.eraser_mode:
+                self.current_brush = SprayBrush(self, size=self.brush_size)
+
+            self.current_brush.draw(x, y)
+
+        except Exception as e:
+            tk.messagebox.showerror(  # type: ignore
+                "Error",
+                f"An error occurred: {str(e)}"
+            )
+```
+De plus, des arguments ont été ajouté avec argparse afin de pouvoir changer manuellement la couleur du canva lors du lancement de l'application.
 
 # Fichiers
 
